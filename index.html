@@ -1,105 +1,44 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 24.8.4.2 (Windows)"/>
-	<meta name="created" content="2025-10-21T00:41:01.048000000"/>
-	<meta name="changed" content="2025-10-21T00:41:24.512000000"/>
+  <meta charset="UTF-8">
+  <title>Doro Party 👻</title>
+  <style>
+    body { background-color: black; color: orange; text-align: center; font-family:'Comic Sans MS', sans-serif; margin-top:100px; }
+    h1 { font-size:2em; }
+    button { font-size:20px; margin:20px; padding:10px 25px; border:none; border-radius:10px; cursor:pointer; transition: transform 0.2s; }
+    #yes { background-color: orange; color:black; }
+    #no { background-color: red; color:white; position: relative; }
+    button:hover { transform: scale(1.1); }
+  </style>
 </head>
-<body lang="fr-FR" dir="ltr"><p>&lt;!DOCTYPE html&gt;</p>
-<p>&lt;html lang=&quot;fr&quot;&gt;</p>
-<p>  &lt;head&gt;</p>
-<p>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
-<p>    &lt;title&gt;Doro Party 👻&lt;/title&gt;</p>
-<p>    &lt;style&gt;</p>
-<p>      body {</p>
-<p>        background-color: black;</p>
-<p>        color: orange;</p>
-<p>        text-align: center;</p>
-<p>        font-family: 'Comic Sans MS', sans-serif;</p>
-<p>        margin-top: 100px;</p>
-<p>      }</p>
-<p><br/>
-<br/>
+<body>
+  <h1>🎃 Veux-tu venir à la <span style="color:red;">Doro Party</span> ? 👻</h1>
+  <button id="yes">Oui 😁</button>
+  <button id="no">Non 😢</button>
 
-</p>
-<p>      h1 {</p>
-<p>        font-size: 2em;</p>
-<p>      }</p>
-<p><br/>
-<br/>
+  <script>
+    const yesButton = document.getElementById("yes");
+    const noButton = document.getElementById("no");
 
-</p>
-<p>      button {</p>
-<p>        font-size: 20px;</p>
-<p>        margin: 20px;</p>
-<p>        padding: 10px 25px;</p>
-<p>        border: none;</p>
-<p>        border-radius: 10px;</p>
-<p>        cursor: pointer;</p>
-<p>        transition: transform 0.2s;</p>
-<p>      }</p>
-<p><br/>
-<br/>
+    yesButton.addEventListener("click", () => {
+      alert("Excellent choix ! Prépare-toi pour la Doro Party 😈🎉");
+    });
 
-</p>
-<p>      #yes {</p>
-<p>        background-color: orange;</p>
-<p>        color: black;</p>
-<p>      }</p>
-<p><br/>
-<br/>
+    noButton.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      noButton.style.position = "absolute";
+      noButton.style.left = `${x}px`;
+      noButton.style.top = `${y}px`;
+    });
+  </script>
 
-</p>
-<p>      #no {</p>
-<p>        background-color: red;</p>
-<p>        color: white;</p>
-<p>        position: relative;</p>
-<p>      }</p>
-<p><br/>
-<br/>
+  <!-- Musique d'ambiance -->
+  <audio id="music" autoplay loop>
+    <source src="halloween.mp3" type="audio/mpeg">
+    Votre navigateur ne supporte pas la lecture audio.
+  </audio>
 
-</p>
-<p>      button:hover {</p>
-<p>        transform: scale(1.1);</p>
-<p>      }</p>
-<p>    &lt;/style&gt;</p>
-<p>  &lt;/head&gt;</p>
-<p>  &lt;body&gt;</p>
-<p>    &lt;h1&gt;🎃 Veux-tu venir à la &lt;span
-style=&quot;color:red;&quot;&gt;Doro Party&lt;/span&gt; ? 👻&lt;/h1&gt;</p>
-<p>    &lt;button id=&quot;yes&quot;&gt;Oui 😁&lt;/button&gt;</p>
-<p>    &lt;button id=&quot;no&quot;&gt;Non 😢&lt;/button&gt;</p>
-<p><br/>
-<br/>
-
-</p>
-<p>    &lt;script&gt;</p>
-<p>      const yesButton = document.getElementById(&quot;yes&quot;);</p>
-<p>      const noButton = document.getElementById(&quot;no&quot;);</p>
-<p><br/>
-<br/>
-
-</p>
-<p>      yesButton.addEventListener(&quot;click&quot;, () =&gt; {</p>
-<p>        alert(&quot;Excellent choix ! Prépare-toi pour la Doro
-Party 😈🎉&quot;);</p>
-<p>      });</p>
-<p><br/>
-<br/>
-
-</p>
-<p>      noButton.addEventListener(&quot;mouseover&quot;, () =&gt; {</p>
-<p>        // Le bouton &quot;Non&quot; s'enfuit</p>
-<p>        const x = Math.random() * (window.innerWidth - 100);</p>
-<p>        const y = Math.random() * (window.innerHeight - 50);</p>
-<p>        noButton.style.position = &quot;absolute&quot;;</p>
-<p>        noButton.style.left = `${x}px`;</p>
-<p>        noButton.style.top = `${y}px`;</p>
-<p>      });</p>
-<p>    &lt;/script&gt;</p>
-<p>  &lt;/body&gt;</p>
-<p>&lt;/html&gt;</p>
 </body>
 </html>
